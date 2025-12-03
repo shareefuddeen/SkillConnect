@@ -6,7 +6,7 @@ const Navbar = () => {
   return (
     <nav className="w-full p-4 bg-transparent nav z-50 sticky top-0 mt-0 flex justify-between items-center">
             <a href="/">
-            <h1 className="syncopate-bold text-2xl font-extrabold flex items-center">
+            <h1 className="syncopate-bold md:text-2xl text-lg font-extrabold flex items-center">
             Skill
             <span className="text-teal-500 text-3xl font-extrabold relative ">
                 <span className="absolute -top-1 -right-2 text-blue-300 opacity-60 text-lg">•</span>

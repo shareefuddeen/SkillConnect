@@ -45,7 +45,7 @@ const About = () => {
         <img src={aboutImage} loading="lazy" alt="About Us Illustration" className="aboutImage -translate-x-20 opacity-0 w-full max-w-md rounded-2xl shadow-xl" />
       </div>
 
-      <div className="flex-1 flex flex-col gap-6">
+      <div className="flex-1 flex flex-col p-4 lg:p-6 gap-6">
         <h2 className="text-4xl about-element translate-x-20 opacity-0 syncopate-bold md:text-5xl font-bold text-gray-800">
           Why Choose <span className="text-teal-500">SkillConnect</span>
         </h2>
