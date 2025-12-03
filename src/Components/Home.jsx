@@ -35,7 +35,7 @@ const Home = () => {
 		
 	},[])
   return (
-    <div className="panel overflow-hidden">
+    <div className="panel overflow-x-hidden">
      <Navbar />
      <Hero />
      <Workflow />
